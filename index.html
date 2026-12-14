@@ -3,19 +3,243 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>HRZZ Project</title>
-  <style>
-    body { margin: 0; min-height: 100vh; display: grid; place-items: center;
-           font-family: system-ui, sans-serif; background: #fafafa; color: #222; }
-    main { text-align: center; padding: 2rem; }
-    h1 { font-weight: 600; margin: 0 0 .5rem; }
-    p { color: #666; margin: 0; }
-  </style>
+  <title>Phi-MemRecon | Fizika strukturiranja aktivnih složenih membrana</title>
+  <meta name="description" content="Istraživački projekt Hrvatske zaklade za znanost na Institutu Ruđer Bošković (2025.–2028.): kako se proteini u staničnim membranama okupljaju u nakupine i kakvu ulogu u tome imaju aktivni procesi u stanici.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/source-sans-3-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/vesicle.js" defer></script>
 </head>
 <body>
-  <main>
-    <h1>HRZZ Project</h1>
-    <p>Website coming soon.</p>
+  <a class="skip-link" href="#sadrzaj">Preskoči na sadržaj</a>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="wordmark" href="#vrh">Phi-MemRecon</a>
+      <nav class="site-nav" aria-label="Glavna navigacija">
+        <a href="#o-projektu">O projektu</a>
+        <a href="#pristup">Pristup</a>
+        <a href="#tim">Tim</a>
+        <a href="#novosti">Novosti</a>
+        <a href="#radovi">Radovi</a>
+        <a href="#financiranje">Financiranje</a>
+        <a href="#kontakt">Kontakt</a>
+      </nav>
+      <a class="lang-switch" href="en/index.html" lang="en" hreflang="en">English</a>
+    </div>
+  </header>
+
+  <main id="sadrzaj">
+    <!-- ================================================================
+         NASLOVNI DIO
+         ================================================================ -->
+    <div class="hero-band">
+    <div class="hero" id="vrh">
+      <div>
+        <h1 class="hero__title">Fizika strukturiranja aktivnih složenih membrana: Rekonstitucijski pristup</h1>
+        <p class="hero__title-en" lang="en">Physics of Patterning Complex Active Membranes: A Reconstitution Approach</p>
+        <p class="hero__lead">Proteini u staničnoj membrani često se okupljaju u nakupine o kojima ovisi kako se stanica veže za okolinu, prima signale i kreće. Istražujemo kako takve nakupine nastaju i kakvu ulogu u tome imaju raznolikost membrane i aktivni procesi u stanici.</p>
+        <dl class="hero__facts">
+          <dt>Voditeljica</dt>
+          <dd>prof. dr. sc. Ana-Sunčana Smith</dd>
+          <dt>Ustanova</dt>
+          <dd>Institut Ruđer Bošković</dd>
+          <dt>Trajanje</dt>
+          <dd>2025.–2028.</dd>
+        </dl>
+      </div>
+      <figure class="vesicle">
+        <canvas id="vesicle-canvas" width="480" height="480" role="img"
+          aria-label="Kugla prekrivena plavim i zelenim mrljama koje se postupno spajaju u veća područja."></canvas>
+        <figcaption>Ilustracija: membrana vezikule koja se razdvaja u dvije lipidne faze. Uzorak je nasumičan i mijenja se pri svakom otvaranju stranice.</figcaption>
+      </figure>
+    </div>
+    </div>
+
+    <!-- ================================================================
+         O PROJEKTU
+         ================================================================ -->
+    <section class="section" id="o-projektu" aria-labelledby="o-projektu-naslov">
+      <h2 class="section__title" id="o-projektu-naslov">O projektu</h2>
+      <div class="section__body">
+        <p>Stanična membrana tanak je dvosloj lipida u koji su uronjeni proteini. Sadrži mnoštvo različitih lipida i proteina, a nije jednolika: proteini se okupljaju u nakupine, a lipidi u područja različitog sastava koja zovemo domenama. Kako se ta struktura uspostavlja i kako je stanica održava, i dalje je velikim dijelom otvoreno pitanje.</p>
+        <p>Pretpostavljamo da upravo raznolikost membrane omogućuje takvo samostalno uređivanje. Proteini ne moraju biti u izravnom dodiru da bi djelovali jedni na druge: membrana prenosi njihov utjecaj, primjerice kada je protein lokalno savije ili oko sebe okupi određene lipide. Takva međudjelovanja zovemo <em>međudjelovanjima posredovanima membranom</em> i očekujemo da sama mogu dovesti do stvaranja proteinskih nakupina.</p>
+        <p>Stanica pritom nije u ravnoteži. Aktinska vlakna, proteinske niti koje čine unutarnji kostur stanice, neprestano rastu i razgrađuju se, troše energiju i guraju membranu. Takve procese zovemo <em>aktivnima</em>. Pretpostavljamo da oni stvaraju naprezanja koja ovise o lokalnom sastavu membrane i tako dodatno pojačavaju njezino strukturiranje.</p>
+        <p>Složene, aktivne membrane teško je proučavati izravno u stanici, a teško ih je i opisati teorijskim modelima. Zato koristimo <em>rekonstitucijski pristup</em>: umjetnu membranu slažemo od poznatih sastojaka, tako da znamo sve što se u sustavu nalazi, i postupno joj dodajemo složenost. Pokuse na takvim sustavima povezujemo s teorijom i simulacijama, a rezultate sa živim stanicama.</p>
+        <p class="goal">Cilj projekta je razumjeti kako nastaju proteinske nakupine u staničnim membranama i kako je njihovo nastajanje povezano s funkcijom stanice.</p>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         PRISTUP
+         ================================================================ -->
+    <section class="section" id="pristup" aria-labelledby="pristup-naslov">
+      <h2 class="section__title" id="pristup-naslov">Pristup</h2>
+      <div class="section__body">
+        <ul class="strands">
+          <li class="strand">
+            <svg class="strand__icon" viewBox="0 0 36 36" aria-hidden="true">
+              <circle cx="18" cy="18" r="14" fill="#5db59a" fill-opacity=".35" stroke="#17223b" stroke-width="1.5"/>
+              <path d="M8.5 13.5c2-4 7.5-5.5 9.5-2.5s-1 7-5 7-6.2-1.8-4.5-4.5z" fill="#3446b0"/>
+              <circle cx="23.5" cy="23" r="3.5" fill="#3446b0"/>
+            </svg>
+            <div>
+              <h3>Pokusi na divovskim vezikulama</h3>
+              <p>Divovske vezikule su mjehurići lipidne membrane veličine stanice. Izrađuju se od nekoliko vrsta lipida i kolesterola, a u membranu se ugrađuju kadherini i integrini, proteini kojima se stanice vežu jedna za drugu, odnosno za podlogu. Unutar vezikule polimerizira aktin, pa membrana postaje aktivna.</p>
+              <p class="strand__where">Laboratorij dr. Kheye Sengupte, CINaM, Marseille</p>
+            </div>
+          </li>
+          <li class="strand">
+            <svg class="strand__icon" viewBox="0 0 36 36" aria-hidden="true">
+              <path d="M9 30c2-15 6-21 10-21s8 6 10 21" fill="#5db59a" fill-opacity=".35" stroke="#3446b0" stroke-width="1.5"/>
+              <path d="M5 4v26.5h27" fill="none" stroke="#17223b" stroke-width="1.5"/>
+            </svg>
+            <div>
+              <h3>Teorija i simulacije</h3>
+              <p>Ponašanje vezikula polazište je za teorijski opis složenih, aktivnih membrana. Razvijamo metode neravnotežne statističke fizike, odnosno fizike sustava izvan ravnoteže, za računanje faznih dijagrama. Fazni dijagram je karta koja pokazuje pri kojem sastavu i kojoj razini aktivnosti membrana ostaje jednolika, a kada se razdvaja u domene.</p>
+              <p>Račune nadopunjuju grubozrnate računalne simulacije, u kojima se skupina molekula prikazuje kao jedna čestica. Tako se mogu simulirati veći dijelovi membrane kroz dulje vrijeme.</p>
+              <p class="strand__where">Grupa prof. dr. sc. Ane-Sunčane Smith, Institut Ruđer Bošković, Zagreb</p>
+            </div>
+          </li>
+          <li class="strand">
+            <svg class="strand__icon" viewBox="0 0 36 36" aria-hidden="true">
+              <path d="M4.5 20c0-7 6-12.5 13.5-12.5 4.5 0 6.5 2 9.5 1.2s4.5 3.8 2.3 6.8c-1.8 2.4.2 5-1.8 8.2s-7 3.3-11 3.3C9.5 27 4.5 26 4.5 20z" fill="#5db59a" fill-opacity=".35" stroke="#17223b" stroke-width="1.5"/>
+              <circle cx="15" cy="19" r="4" fill="#3446b0"/>
+            </svg>
+            <div>
+              <h3>Pokusi na stanicama</h3>
+              <p>Na staničnim modelima istražuje se kako aktivnost utječe na organizaciju membrane, oblik stanice, njezino prianjanje i kretanje. Tako se rezultati dobiveni na vezikulama povezuju sa živim stanicama.</p>
+              <p class="strand__where">Laboratorij dr. sc. Igora Webera, Institut Ruđer Bošković, Zagreb</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         TIM
+         Za novu osobu kopirajte jedan <li class="person"> ... </li> blok.
+         Isto napravite i u en/index.html.
+         ================================================================ -->
+    <section class="section" id="tim" aria-labelledby="tim-naslov">
+      <h2 class="section__title" id="tim-naslov">Tim</h2>
+      <div class="section__body section__body--wide">
+        <ul class="people">
+          <li class="person">
+            <p class="person__name">prof. dr. sc. Ana-Sunčana Smith</p>
+            <p class="person__role">Voditeljica projekta</p>
+            <p class="person__place">Grupa za računalne bioznanosti, Zavod za fizičku kemiju, Institut Ruđer Bošković, Zagreb<br>Friedrich-Alexander-Universität Erlangen-Nürnberg</p>
+            <p class="person__contact"><a href="mailto:asmith@irb.hr">asmith@irb.hr</a></p>
+          </li>
+          <li class="person">
+            <p class="person__name">dr. Kheya Sengupta</p>
+            <p class="person__role">Suradnica, pokusi na vezikulama</p>
+            <p class="person__place">Centre Interdisciplinaire de Nanoscience de Marseille (CINaM), CNRS i Sveučilište Aix-Marseille, Francuska</p>
+          </li>
+          <li class="person">
+            <p class="person__name">dr. sc. Igor Weber</p>
+            <p class="person__role">Suradnik, pokusi na stanicama</p>
+            <p class="person__place">Zavod za molekularnu biologiju, Institut Ruđer Bošković, Zagreb</p>
+          </li>
+          <!--
+          <li class="person">
+            <p class="person__name">Ime Prezime</p>
+            <p class="person__role">Doktorand / poslijedoktorand / suradnik</p>
+            <p class="person__place">Ustanova, grad</p>
+            <p class="person__contact"><a href="mailto:ime.prezime@irb.hr">ime.prezime@irb.hr</a></p>
+          </li>
+          -->
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         NOVOSTI (najnovije na vrhu)
+         Za novu vijest kopirajte jedan <li class="news__item"> ... </li> blok
+         i stavite ga na vrh popisa.
+         ================================================================ -->
+    <section class="section" id="novosti" aria-labelledby="novosti-naslov">
+      <h2 class="section__title" id="novosti-naslov">Novosti</h2>
+      <div class="section__body">
+        <ol class="news" reversed>
+          <li class="news__item">
+            <time datetime="2025-12-15">15. prosinca 2025.</time>
+            <p>Projekt je započeo. Trajat će tri godine, do 14. prosinca 2028.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         RADOVI
+         Kad bude prvih radova: obrišite odlomak "empty", otkomentirajte
+         <ol class="pubs"> i dodajte jedan <li> po radu.
+         ================================================================ -->
+    <section class="section" id="radovi" aria-labelledby="radovi-naslov">
+      <h2 class="section__title" id="radovi-naslov">Radovi</h2>
+      <div class="section__body">
+        <p class="empty">Ovdje ćemo navoditi znanstvene radove i izlaganja nastala u sklopu projekta.</p>
+        <!--
+        <ol class="pubs" reversed>
+          <li>Prezime, I., Smith, A.-S. (2026). Naslov rada. <i>Časopis</i> 12, 345. <a href="https://doi.org/10.xxxx/xxxxx">doi:10.xxxx/xxxxx</a></li>
+        </ol>
+        -->
+      </div>
+    </section>
+
+    <!-- ================================================================
+         FINANCIRANJE
+         ================================================================ -->
+    <section class="section" id="financiranje" aria-labelledby="financiranje-naslov">
+      <h2 class="section__title" id="financiranje-naslov">Financiranje</h2>
+      <div class="section__body">
+        <p>Projekt financira <a href="https://hrzz.hr/">Hrvatska zaklada za znanost</a> (HRZZ) u sklopu natječaja Istraživački projekti (IP-2025-02).</p>
+        <dl class="facts">
+          <div><dt>Akronim</dt><dd>Phi-MemRecon</dd></div>
+          <!-- TODO: upisati točnu šifru projekta iz ugovora s HRZZ-om
+          <div><dt>Šifra projekta</dt><dd>IP-2025-02-____</dd></div>
+          -->
+          <div><dt>Voditeljica</dt><dd>prof. dr. sc. Ana-Sunčana Smith</dd></div>
+          <div><dt>Ustanova</dt><dd>Institut Ruđer Bošković, Zagreb</dd></div>
+          <div><dt>Trajanje</dt><dd>15. 12. 2025. – 14. 12. 2028.</dd></div>
+          <div><dt>Iznos financiranja</dt><dd>196.549,75 €</dd></div>
+          <div><dt>Znanstveno polje</dt><dd>Prirodne znanosti, fizika</dd></div>
+        </dl>
+        <p>Podaci o projektu nalaze se i u <a href="https://www.croris.hr/projekti/projekt/15998">CroRIS-u</a>, informacijskom sustavu hrvatske znanosti, te na <a href="https://www.irb.hr/Istrazivanja/Projekti/Fizika-strukturiranja-aktivnih-slozenih-membrana-Rekonstitucijski-pristup">stranicama Instituta Ruđer Bošković</a>.</p>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         KONTAKT
+         ================================================================ -->
+    <section class="section contact" id="kontakt" aria-labelledby="kontakt-naslov">
+      <h2 class="section__title" id="kontakt-naslov">Kontakt</h2>
+      <div class="section__body">
+        <p>Za pitanja o projektu i mogućnostima suradnje javite se voditeljici projekta.</p>
+        <address>
+          prof. dr. sc. Ana-Sunčana Smith<br>
+          Institut Ruđer Bošković<br>
+          Bijenička cesta 54<br>
+          10000 Zagreb, Hrvatska
+        </address>
+        <ul class="links">
+          <li><a href="mailto:asmith@irb.hr">asmith@irb.hr</a></li>
+          <li><a href="tel:+38514571366">+385 1 457 1366</a></li>
+        </ul>
+      </div>
+    </section>
   </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div class="site-footer__funder">
+        <!-- Logo HRZZ-a: spremite službenu datoteku u img/ i otkomentirajte:
+        <img src="img/hrzz-logo.svg" alt="Hrvatska zaklada za znanost">
+        -->
+        <p>Projekt financira Hrvatska zaklada za znanost.</p>
+      </div>
+      <p class="site-footer__small">Institut Ruđer Bošković, Zagreb</p>
+    </div>
+  </footer>
 </body>
 </html>

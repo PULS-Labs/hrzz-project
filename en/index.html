@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Phi-MemRecon | Physics of Patterning Complex Active Membranes</title>
+  <meta name="description" content="Croatian Science Foundation research project at the Ruđer Bošković Institute (2025–2028): how proteins in cell membranes gather into clusters, and what active processes in the cell have to do with it.">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="../fonts/source-sans-3-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/vesicle.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="wordmark" href="#top">Phi-MemRecon</a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#approach">Approach</a>
+        <a href="#team">Team</a>
+        <a href="#news">News</a>
+        <a href="#publications">Publications</a>
+        <a href="#funding">Funding</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="lang-switch" href="../index.html" lang="hr" hreflang="hr">Hrvatski</a>
+    </div>
+  </header>
+
+  <main id="content">
+    <!-- ================================================================
+         HERO
+         ================================================================ -->
+    <div class="hero-band">
+    <div class="hero" id="top">
+      <div>
+        <h1 class="hero__title">Physics of Patterning Complex Active Membranes: A Reconstitution Approach</h1>
+        <p class="hero__title-en" lang="hr">Fizika strukturiranja aktivnih složenih membrana: Rekonstitucijski pristup</p>
+        <p class="hero__lead">Proteins in the cell membrane often gather into clusters that the cell relies on to attach to its surroundings, receive signals and move. We study how these clusters form, and what part the variety of the membrane and the active processes in the cell play in it.</p>
+        <dl class="hero__facts">
+          <dt>Principal investigator</dt>
+          <dd>Prof. Ana-Sunčana Smith</dd>
+          <dt>Host institution</dt>
+          <dd>Ruđer Bošković Institute</dd>
+          <dt>Duration</dt>
+          <dd>2025–2028</dd>
+        </dl>
+      </div>
+      <figure class="vesicle">
+        <canvas id="vesicle-canvas" width="480" height="480" role="img"
+          aria-label="A sphere covered in blue patches on a pale background that gradually merge into larger areas."></canvas>
+        <figcaption>Illustration: a vesicle membrane separating into two lipid phases. The pattern is random and changes every time the page loads.</figcaption>
+      </figure>
+    </div>
+    </div>
+
+    <!-- ================================================================
+         ABOUT
+         ================================================================ -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <h2 class="section__title" id="about-title">About the project</h2>
+      <div class="section__body">
+        <p>The cell membrane is a thin double layer of lipids with proteins embedded in it. It contains many different lipids and proteins, and it is not uniform: proteins gather into clusters, and lipids into areas of different composition that we call domains. How this structure arises, and how the cell maintains it, is still largely an open question.</p>
+        <p>Our hypothesis is that the variety of the membrane is what allows it to organise itself. Proteins do not need to touch to affect each other: the membrane carries their influence, for example when a protein bends it locally or gathers particular lipids around itself. We call these <em>membrane-mediated interactions</em>, and we expect that they alone can drive proteins into clusters.</p>
+        <p>A living cell is not in equilibrium. Actin filaments, the protein strands that make up the cell's internal skeleton, keep growing and breaking down, using energy and pushing on the membrane. We call such processes <em>active</em>. We expect them to create stresses that depend on the local composition of the membrane, and so to strengthen the patterning further.</p>
+        <p>Complex, active membranes are hard to study directly in cells, and hard to describe with theoretical models. That is why we take a <em>reconstitution approach</em>: we build an artificial membrane from known ingredients, so that we know everything in the system, and add complexity step by step. We link experiments on these systems to theory and simulations, and the results to living cells.</p>
+        <p class="goal">The goal of the project is to understand how protein clusters form in cell membranes, and how their formation is linked to what the cell does.</p>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         APPROACH
+         ================================================================ -->
+    <section class="section" id="approach" aria-labelledby="approach-title">
+      <h2 class="section__title" id="approach-title">Approach</h2>
+      <div class="section__body">
+        <ul class="strands">
+          <li class="strand">
+            <svg class="strand__icon" viewBox="0 0 36 36" aria-hidden="true">
+              <circle cx="18" cy="18" r="14" fill="#5db59a" fill-opacity=".35" stroke="#17223b" stroke-width="1.5"/>
+              <path d="M8.5 13.5c2-4 7.5-5.5 9.5-2.5s-1 7-5 7-6.2-1.8-4.5-4.5z" fill="#3446b0"/>
+              <circle cx="23.5" cy="23" r="3.5" fill="#3446b0"/>
+            </svg>
+            <div>
+              <h3>Experiments on giant vesicles</h3>
+              <p>Giant vesicles are bubbles of lipid membrane about the size of a cell. They are made from several kinds of lipid plus cholesterol, and cadherins and integrins are built into the membrane: these are the proteins cells use to attach to each other and to the surface they sit on. Actin polymerises inside the vesicle, which makes the membrane active.</p>
+              <p class="strand__where">Lab of Dr. Kheya Sengupta, CINaM, Marseille</p>
+            </div>
+          </li>
+          <li class="strand">
+            <svg class="strand__icon" viewBox="0 0 36 36" aria-hidden="true">
+              <path d="M9 30c2-15 6-21 10-21s8 6 10 21" fill="#5db59a" fill-opacity=".35" stroke="#3446b0" stroke-width="1.5"/>
+              <path d="M5 4v26.5h27" fill="none" stroke="#17223b" stroke-width="1.5"/>
+            </svg>
+            <div>
+              <h3>Theory and simulation</h3>
+              <p>How the vesicles behave is the starting point for a theory of complex, active membranes. We develop methods of non-equilibrium statistical physics, the physics of systems away from equilibrium, to calculate phase diagrams. A phase diagram is a map showing at which composition and level of activity the membrane stays uniform, and when it separates into domains.</p>
+              <p>The calculations are paired with coarse-grained computer simulations, in which a group of molecules is represented as a single particle. This makes it possible to simulate larger patches of membrane over longer times.</p>
+              <p class="strand__where">Group of Prof. Ana-Sunčana Smith, Ruđer Bošković Institute, Zagreb</p>
+            </div>
+          </li>
+          <li class="strand">
+            <svg class="strand__icon" viewBox="0 0 36 36" aria-hidden="true">
+              <path d="M4.5 20c0-7 6-12.5 13.5-12.5 4.5 0 6.5 2 9.5 1.2s4.5 3.8 2.3 6.8c-1.8 2.4.2 5-1.8 8.2s-7 3.3-11 3.3C9.5 27 4.5 26 4.5 20z" fill="#5db59a" fill-opacity=".35" stroke="#17223b" stroke-width="1.5"/>
+              <circle cx="15" cy="19" r="4" fill="#3446b0"/>
+            </svg>
+            <div>
+              <h3>Experiments on cells</h3>
+              <p>Cell models are used to study how activity affects the organisation of the membrane, the shape of the cell, how it attaches and how it moves. This links the results from vesicles to living cells.</p>
+              <p class="strand__where">Lab of Dr. Igor Weber, Ruđer Bošković Institute, Zagreb</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         TEAM
+         To add a person, copy one <li class="person"> ... </li> block.
+         Do the same in ../index.html.
+         ================================================================ -->
+    <section class="section" id="team" aria-labelledby="team-title">
+      <h2 class="section__title" id="team-title">Team</h2>
+      <div class="section__body section__body--wide">
+        <ul class="people">
+          <li class="person">
+            <p class="person__name">Prof. Ana-Sunčana Smith</p>
+            <p class="person__role">Principal investigator</p>
+            <p class="person__place">Group for Computational Life Sciences, Division of Physical Chemistry, Ruđer Bošković Institute, Zagreb<br>Friedrich-Alexander-Universität Erlangen-Nürnberg</p>
+            <p class="person__contact"><a href="mailto:asmith@irb.hr">asmith@irb.hr</a></p>
+          </li>
+          <li class="person">
+            <p class="person__name">Dr. Kheya Sengupta</p>
+            <p class="person__role">Collaborator, vesicle experiments</p>
+            <p class="person__place">Centre Interdisciplinaire de Nanoscience de Marseille (CINaM), CNRS and Aix-Marseille University, France</p>
+          </li>
+          <li class="person">
+            <p class="person__name">Dr. Igor Weber</p>
+            <p class="person__role">Collaborator, cell experiments</p>
+            <p class="person__place">Division of Molecular Biology, Ruđer Bošković Institute, Zagreb</p>
+          </li>
+          <!--
+          <li class="person">
+            <p class="person__name">First Last</p>
+            <p class="person__role">PhD student / Postdoc / Collaborator</p>
+            <p class="person__place">Institution, city</p>
+            <p class="person__contact"><a href="mailto:first.last@irb.hr">first.last@irb.hr</a></p>
+          </li>
+          -->
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         NEWS (newest first)
+         To add news, copy one <li class="news__item"> ... </li> block
+         and put it at the top of the list.
+         ================================================================ -->
+    <section class="section" id="news" aria-labelledby="news-title">
+      <h2 class="section__title" id="news-title">News</h2>
+      <div class="section__body">
+        <ol class="news" reversed>
+          <li class="news__item">
+            <time datetime="2025-12-15">15 December 2025</time>
+            <p>The project has started. It runs for three years, until 14 December 2028.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         PUBLICATIONS
+         When the first papers come out: delete the "empty" paragraph,
+         uncomment <ol class="pubs"> and add one <li> per paper.
+         ================================================================ -->
+    <section class="section" id="publications" aria-labelledby="publications-title">
+      <h2 class="section__title" id="publications-title">Publications</h2>
+      <div class="section__body">
+        <p class="empty">Papers and talks from the project will be listed here.</p>
+        <!--
+        <ol class="pubs" reversed>
+          <li>Last, F., Smith, A.-S. (2026). Title of the paper. <i>Journal</i> 12, 345. <a href="https://doi.org/10.xxxx/xxxxx">doi:10.xxxx/xxxxx</a></li>
+        </ol>
+        -->
+      </div>
+    </section>
+
+    <!-- ================================================================
+         FUNDING
+         ================================================================ -->
+    <section class="section" id="funding" aria-labelledby="funding-title">
+      <h2 class="section__title" id="funding-title">Funding</h2>
+      <div class="section__body">
+        <p>The project is funded by the <a href="https://hrzz.hr/">Croatian Science Foundation</a> (Hrvatska zaklada za znanost, HRZZ) under its Research Projects call (IP-2025-02).</p>
+        <dl class="facts">
+          <div><dt>Acronym</dt><dd>Phi-MemRecon</dd></div>
+          <!-- TODO: add the exact project code from the HRZZ contract
+          <div><dt>Project code</dt><dd>IP-2025-02-____</dd></div>
+          -->
+          <div><dt>Principal investigator</dt><dd>Prof. Ana-Sunčana Smith</dd></div>
+          <div><dt>Host institution</dt><dd>Ruđer Bošković Institute, Zagreb</dd></div>
+          <div><dt>Duration</dt><dd>15 Dec 2025 – 14 Dec 2028</dd></div>
+          <div><dt>Funding</dt><dd>€196,549.75</dd></div>
+          <div><dt>Field</dt><dd>Natural sciences, physics</dd></div>
+        </dl>
+        <p>The project is also listed in <a href="https://www.croris.hr/projekti/projekt/15998">CroRIS</a>, the Croatian research information system, and on the <a href="https://www.irb.hr/eng/Research/Projects/Physics-of-Patterning-Complex-Active-Membranes-A-Reconstitution-Approach">Ruđer Bošković Institute website</a>.</p>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         CONTACT
+         ================================================================ -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <h2 class="section__title" id="contact-title">Contact</h2>
+      <div class="section__body">
+        <p>For questions about the project or possible collaboration, contact the principal investigator.</p>
+        <address>
+          Prof. Ana-Sunčana Smith<br>
+          Ruđer Bošković Institute<br>
+          Bijenička cesta 54<br>
+          10000 Zagreb, Croatia
+        </address>
+        <ul class="links">
+          <li><a href="mailto:asmith@irb.hr">asmith@irb.hr</a></li>
+          <li><a href="tel:+38514571366">+385 1 457 1366</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div class="site-footer__funder">
+        <!-- HRZZ logo: save the official file in img/ and uncomment:
+        <img src="../img/hrzz-logo.svg" alt="Croatian Science Foundation">
+        -->
+        <p>This project is funded by the Croatian Science Foundation.</p>
+      </div>
+      <p class="site-footer__small">Ruđer Bošković Institute, Zagreb</p>
+    </div>
+  </footer>
+</body>
+</html>
